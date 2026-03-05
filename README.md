@@ -1,4 +1,4 @@
-# 📝 Python To-Do List Application
+# Python To-Do List Application
 
 A simple command-line To-Do List application built using Python.  
 This application allows users to manage daily tasks by adding, viewing, marking tasks as completed, and removing tasks.
@@ -6,7 +6,7 @@ This application allows users to manage daily tasks by adding, viewing, marking 
 The tasks are stored in a text file so that they remain saved even after closing the program.
 
 
-## 🚀 Features
+## Features
 
 - Add new tasks
 - View all tasks
@@ -16,8 +16,9 @@ The tasks are stored in a text file so that they remain saved even after closing
 
 
 
-## 🛠 Technologies Used
+## Technologies Used
 
 - Python
 - File Handling
 - Command Line Interface (CLI)
+
